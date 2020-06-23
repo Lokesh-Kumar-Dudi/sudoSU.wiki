@@ -17,7 +17,7 @@ Click `Help` Button in the right upper corner to know more about the parameters 
 Click the `Refresh` Button on the left side of `Help` Button to unselect all parameters.
 1. After selecting Parameters Click `Finish`. You are done.
 1. You can check the status of `New Project` creation Process by Clicking on _`Messages`_.
-1. You should be newly created `Projects` folder in your installation directory.
+1. You should be able to see the newly created project in `Projects` folder in your installation directory.
 # 
 # Opening a Project:
 1. Click `Project` for project menu dropdown.
