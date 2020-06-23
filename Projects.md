@@ -24,4 +24,4 @@ Click the `Refresh` Button on the left side of `Help` Button to unselect all par
 1. Click `Open` from project menu dropdown.
 1. By Default `sudoSU` looks for 'your projects' in `Projects` folder in the installation directory.
 1. You can choose a Project from there or any folder having SU files.
-1. Default behaviour can be changed by going into `Settings`. It is discussed here.
+1. Default behaviour can be changed by going into `Settings`. It is discussed [here](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Settings).
