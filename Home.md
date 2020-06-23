@@ -2,5 +2,4 @@
 
 ***
 
-![sudoSU Homescreen on Startup](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/sudoSU.png)
-sudoSU Homescreen on Startup
+![sudoSU Homescreen on Startup](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/sudoSU_Home.png)
