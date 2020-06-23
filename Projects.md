@@ -10,7 +10,7 @@
 1. To Create an Empty Project, Select Empty Project CheckButton at the bottom and Click `Next`. You are done.
 1. To Create a SEGY Project, Click on the Button below "Choose a SEGY file". Select a SEGY file and Click `Next`.
 1. A new Dialog will Pop-Up.  
-![New Project Dialog SEGYREAD](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/New_Project_SEGYREAD.png).
+![New Project Dialog SEGYREAD](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/New_Project_Dialog_SEGYREAD.png).
 1. Choose parameters to Convert SEGY file into a SU file using SEGYREAD to be used in the project.
 1. Hover the mouse pointer over CheckButton label to get a brief description about the parameter or you can   
 Click `Help` Button in the right upper corner to know more about the parameters and their uses.  
