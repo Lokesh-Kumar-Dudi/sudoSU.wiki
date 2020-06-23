@@ -18,4 +18,4 @@ This will apply the changes done to `.bashrc`.
 9. Steps 4-8 are required to make `sudoSU` command to run the GUI from a terminal.
 
 ***
-
+Installation is Complete now. 
