@@ -1,0 +1,1 @@
+[Next](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Installation)
