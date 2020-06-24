@@ -13,5 +13,5 @@
 1. You can enter a directory path in the field provided.  
 1. Click on `Apply` to save changes and `Close` to close the **Settings** window.
 #
-# Note:
+### Note:
 1. The `Dimension` and `Project` settings take place on restarting the GUI while the **Theme** changes Immediately upon Checking and Unchecking the Button.
