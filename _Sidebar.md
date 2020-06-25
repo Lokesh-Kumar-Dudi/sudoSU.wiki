@@ -6,4 +6,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3b. Opening a Project](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Projects#opening-a-project)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3b. Saving a Project](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Projects#saving-a-project)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3d. Closing a Project](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Projects#closing-a-project)   
-&nbsp;&nbsp;&nbsp;&nbsp;[4. Settings](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Settings)
+&nbsp;&nbsp;&nbsp;&nbsp;[4. Settings](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Settings)  
+&nbsp;&nbsp;&nbsp;&nbsp;[5. Processing](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5a. Selecting Files to Process](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#selecting-files-to-process)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5b. Processing with SU Commands](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#processing-with-su-commands)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5c. Creating Workflows](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#creating-workflows)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5d. Processing with Workflows](  https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#processing-with-workflows)
+
+  
