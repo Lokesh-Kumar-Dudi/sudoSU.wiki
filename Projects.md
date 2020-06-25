@@ -42,7 +42,8 @@ Click the `Refresh` Button on the left side of `Help` Button to unselect all par
 1. Click `Close` from project menu dropdown. 
 1. If you haven't saved all of your current session's command history a Dialog will Pop up that looks like following picture:  
 &nbsp;&nbsp;&nbsp;&nbsp;  
+![Closing project dialog](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/Closing_project.png)  
 &nbsp;&nbsp;&nbsp;&nbsp;
 1. Select 'Close' to discard any changes in command history and close current project.
 1. Select 'Save and Close' to save any changes in command history and close the project.   
-1. Closing a project will clear the `Project Files, Workflows` and `Selected Files` sections in the home screen.  
+1. Closing a project will clear the `Staging area, Project Files, Workflows` and `Selected Files` sections in the home screen.  
