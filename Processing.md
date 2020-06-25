@@ -62,4 +62,4 @@ e.g. if you append `SUGAIN` command to Workflow with `Prefix` being 'demo_prefix
 1. Select the Dialog and reopen it to proceed with the processing.
 1. Click 'Delete` to delete the Workflow from Your Project.
 1. Double Click on a workflow, Select a File from `Project Files` section, and Click run to execute the Workflow with your input file.
-
+1. Click `Refresh` Button in `Project Files` section to see the newly created files.
