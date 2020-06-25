@@ -11,6 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5a. Selecting Files to Process](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#selecting-files-to-process)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5b. Processing with SU Commands](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#processing-with-su-commands)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5c. Creating Workflows](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#creating-workflows)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5d. Processing with Workflows](  https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#processing-with-workflows)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5d. Processing with Workflows](  https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Processing#processing-with-workflows)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[6. Miscellaneous](https://github.com/Lokesh-Kumar-Dudi/sudoSU/wiki/Miscellaneous)
 
   
