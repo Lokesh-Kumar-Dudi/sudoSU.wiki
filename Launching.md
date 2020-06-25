@@ -1,4 +1,4 @@
-# There are 4 ways to Launch the GUI as listed Below:
+# 4 ways to Launch the GUI:
 
 1. Open sudoSU from terminal anywhere in the system by executing the following Command.   
 `sudoSU`  
