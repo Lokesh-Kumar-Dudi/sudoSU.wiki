@@ -1,9 +1,8 @@
-# Quick Tips:
-1. The Embedded Terminal in `sudoSU` works just like a normal terminal. i.e. you can even access **python** _REPL_  
-as well as all the other terminal commands for **linux**.
-1. You can select a portion of text in Terminal and copy it by right clicking and selecting `Copy`.  
-1. Paste the selection in Terminal by right clicking and selecting `Paste'.  
-1. Clear the Terminal by right clicking and selecting `Clear'. This does't erase your history.
-1. You can create and copy `.sh` files in workflows folder under Your Project folder given that first line in such files is:  
-`infile=input_file` so that sudoSU can take an input file and process it upon clicking `Run`.  
-1. Refresh `Project Files` often to make the most recent files show up.
+# Quick Tips
+
+* The terminal in sudoSU is a normal Linux terminal. All SeisUnix programs, Python and the usual commands can be used in it.
+* Right-click in the terminal to copy, paste or clear it. Clearing does not erase the history.
+* Workflows are bash scripts in the `workflows` folder of a project. You can add your own `.sh` files there. sudoSU passes the input file as the first argument, so start with:
+
+      #!/bin/bash
+      infile="$1"

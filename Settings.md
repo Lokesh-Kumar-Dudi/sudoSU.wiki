@@ -1,24 +1,23 @@
-# Changing Default Appearance settings:  
-1. Click on `Settings` to open **Settings** window.
-1. You can change `width` and `height` of the window by providing Integer values in the respective fields.
-1. You can manually resize window and Click `Current Size` Button to automatically fill the `width` and `height` fields.   
-1. You can also choose to apply `Dark Theme` if your system settings are compatible. 
-1. Click on `Apply` to save changes and `Close` to close the **Settings** window.
-&nbsp;&nbsp;&nbsp;&nbsp;    
-![Appearance settings Dialog](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/Appearance_settings.png)  
-&nbsp;&nbsp;&nbsp;&nbsp; 
-#
-# Changing Default Project settings:
-1. Click on `Project` in **Settings** window to change default `Projects` directory.
-1. This directory address is where **sudoSU** looks for Your projects by default.
-1. Click on `Choose` Button to select a folder that contains your SU/SEGY projects.  
-**or**  
-1. You can enter a directory path in the field provided.  
-1. Click on `Apply` to save changes and `Close` to close the **Settings** window.  
-&nbsp;&nbsp;&nbsp;&nbsp;    
-![Project settings Dialog](https://github.com/Lokesh-Kumar-Dudi/sudoSU/blob/master/wikipics/Project_settings.png)  
-&nbsp;&nbsp;&nbsp;&nbsp; 
-#
-### Note:
-1. The `Dimension` and `Project` settings take place on restarting the GUI while  
-the **Theme** changes Immediately upon Checking and Unchecking the Button.
+# Appearance
+
+The **Dark** switch at the top right of the app changes between the dark and the light theme.
+
+The desktop takes the size of your browser window.
+
+# Container Settings
+
+Set these in the environment, or in a file named `.env` next to `docker-compose.yml`. Run `docker compose up -d` again to apply them.
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `VNC_PASSWORD` | none | Password for the desktop and the uploads (VNC uses the first 8 characters) |
+| `SUDOSU_BIND` | `127.0.0.1` | Address to listen on; `0.0.0.0` opens it to the network |
+| `SUDOSU_ALLOWED_HOSTS` | none | Extra host names accepted when no password is set, separated by commas |
+| `VNC_GEOMETRY` | `1920x1080` | Initial desktop size |
+
+For example, to let others on your network use it, put this in `.env`:
+
+    SUDOSU_BIND=0.0.0.0
+    VNC_PASSWORD=choose-one
+
+Always set a password when you do this. The traffic is not encrypted, so put a TLS reverse proxy in front before using it over an untrusted network.

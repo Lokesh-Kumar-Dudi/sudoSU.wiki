@@ -1,14 +1,19 @@
-# 4 ways to Launch the GUI:
+# Launching
 
-1. Open sudoSU from terminal anywhere in the system by executing the following Command.   
-`sudoSU`  
-An alternate to the command above is `~/bin/sudoSU` 
-2. An App shortcut will also be added to your Applications List, search **sudoSU** and run it from there.
-3. Copy the file named **sudoSU** from `~/bin` to Your Desktop to run the GUI from desktop.
-4. Go to your Installation directory, go to `/bin/main` and execute the following command:  
-`python3 sudoSU.py`  
-# 
-### Note:  
-To find and resolve Runtime or Launching errors, try methods 1 and 4. You can create an issue [here](https://github.com/Lokesh-Kumar-Dudi/sudoSU/issues),  
-if you can not resolve errors.  
-# 
+Run these in the `sudoSU` folder:
+
+| To | Command |
+|---|---|
+| Start in the background | `docker compose up -d` |
+| Stop | `docker compose down` |
+| See the messages | `docker compose logs` |
+
+Then open <http://localhost:6080>. sudoSU starts by itself. If you close its window, open it again from the *Applications* menu of the desktop.
+
+A container that is not stopped with `docker compose down` starts again together with Docker.
+
+A native VNC client can connect to `localhost:5901` instead. The upload panel is only available in the browser.
+
+## Problems
+
+If something does not work, look at `docker compose logs` first. If you cannot resolve it, create an [issue](https://github.com/Lokesh-Kumar-Dudi/sudoSU/issues) and include the messages.

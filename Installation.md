@@ -1,21 +1,27 @@
-### Follow the steps described below to Install sudoSU.
+# Installation
 
-***
-1. Clone the source code using **git** or Download the zip folder from the [Repository](https://github.com/Lokesh-Kumar-Dudi/sudoSU).  
-2. Open a terminal in the directory where your source code is and execute the following command.  
-`bash install.sh`
-3. The Default installation directory is `~/sudoSU`. You can provide the full path of any directory you want your installation directory to be.   
-4. Execute the following command in the terminal after the installation is complete.  
-`gedit ~/.bashrc`
-5. This should open `.bashrc` file from your home directory in a text editor.
-6. Now add the following line at the last line of your `.bashrc` file.  
-`export PATH=$PATH:~/bin`   
-This will let the terminal know where to look for `sudoSU` command. 
-7. Now Execute the following command in the terminal.  
-`source ~/.bashrc`  
-This will apply the changes done to `.bashrc`.
-8. Now your system knows What to do when you want to run **sudoSU**.
-9. Steps 4-8 are required to make `sudoSU` command to run the GUI from a terminal.
+sudoSU runs in a container, so SeisUnix does not have to be installed on your computer. You need git and [Docker](https://docs.docker.com/get-docker/) with Compose.
 
-***
-Installation is complete now. 
+1. Get the source code:
+
+       git clone https://github.com/Lokesh-Kumar-Dudi/sudoSU.git
+       cd sudoSU
+
+2. Build and start it:
+
+       docker compose up --build
+
+3. Open <http://localhost:6080> in your browser.
+
+The first build downloads and compiles SeisUnix, which takes a while. If the download is interrupted, run the command again; finished steps are not repeated.
+
+## Updating
+
+    git pull
+    docker compose up --build
+
+Your files in `./data` and `./projects` are kept.
+
+## Coming from an older version
+
+`install.sh` and the `~/bin/sudoSU` command no longer exist. To keep using your old projects, copy their folders into `./projects`.
